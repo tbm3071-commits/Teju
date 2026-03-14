@@ -1,0 +1,170 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    line-height: 1.6;
+    background-color: palevioletred;
+}
+
+main{
+    width: 100%;
+    background: url(te.jpg.jpeg);
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    position: relative;
+    font-family: sans-serif;
+}
+
+.navbar{
+    width: 86%;
+    display: flex;
+    margin: auto;
+    padding: 15PX 0;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar .logo{
+    width: 160px;
+    cursor: pointer;
+    margin-top: -3%;
+    margin-left: -2%;
+}
+
+ul{
+    margin-top: -4%;
+}
+
+ul li{
+    list-style: none;
+    display: inline-block;
+    padding: 10px 16px;
+}
+
+ul li a{
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    color: green;
+    margin-top: -3%;
+    transition: .4s ease;
+}
+
+ul li a:hover{
+    color: ;
+}
+
+.info{
+    margin-left: 7%;
+    margin-top: 6%;
+}
+
+.info h1{
+    font-size: 65px;
+    color: green;
+}
+
+.info h3{
+    font-size: 18px;
+    letter-spacing: 1px;
+    line-height: 24px;
+}
+
+.info span{
+    color: darkcyan;
+}
+
+.info a{
+    text-decoration: none;
+    color: black;
+    background: rgb(red, green, blue);
+    margin: 26px 0;
+    padding: 10px 18px;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+.info a:hover{
+    background: green;
+}
+
+.image{
+    width: 60%;
+    height: 200%;
+    position: absolute;
+    right: 100px;
+    bottom: 0;
+}
+
+.image img{
+    position: absolute;
+    height: 180px;
+    left: 40px;
+    transform: translate(-50%);
+    bottom: 0;
+    transition: left 2s ease;
+}
+
+.image:hover .girl{
+    left: 55%;
+}
+.hero{
+    background:#f4f4f4;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero h1{
+    font-size:40px;
+}
+
+/* Skills */
+.skills ul{
+    display:flex;
+    flex-wrap:wrap;
+}
+
+.skills li{
+    background:#ddd;
+    margin:10px;
+    padding:10px 20px;
+    border-radius:5px;
+}
+
+/* Projects */
+.projects .project-box{
+    background:#f4f4f4;
+    padding:20px;
+    margin:15px 0;
+    border-radius:5px;
+}
+
+/* Contact */
+.contact form{
+    display:flex;
+    flex-direction:column;
+}
+
+.contact input,
+.contact textarea{
+    margin:10px 0;
+    padding:10px;
+}
+
+.contact button{
+    background:#333;
+    color:white;
+    padding:10px;
+    border:none;
+}
+
+/* Footer */
+footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:15px;
+}

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>personal portfolio website</title>
+</head>
+<link rel="stylesheet" href="tejus.css">
+<body>
+    <header>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="bg.jpg.jpg" class="logo">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Portfolio</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </header>
+            </nav>
+            <div class="header-text">
+                <p>web developer</p>
+                <h1>Hi,I'm<span>Tejaswini BM</span><br>from Davangere</h1>
+            </div> 
+        </div>
+     </div>
+     <div id="about Me">
+            <div class="container">
+                <div class="row">
+                    <div class="about-col-1">
+                         <img src="he.jpg.jpeg"> 
+                    </div>
+                </div>
+                <div class="about-col-2">
+                        <h1 class="sub-title">About me</h1>
+                        <p>Hi, I'm Tejaswini, a web developer with a passion for creating awesome websites.
+                        i've worked on various projects and honed my skills in HTML,CSS and javascript.
+                        and my hobbies include Mehandi designing and fashion cloth designing.I enjoy creating different mehandi patterns and designing clothes.
+                        I am also very emotionally connected with my lovable family,
+                        i like to spend a lot of my time with them.my family is very important to me 
+                        and they gives me happiness and support.</p>
+
+                        <div class="tab-titles">
+                            <p class="tab-links active-link" onclick="opentab('skills')">skills</p>
+                            <p class="tab-links" onclick="opentab('education')">Education</p>
+                        </div>
+                        <div class="tab-contents active-tab" id="skills">
+                           <ul>
+                               <li><span>UI?UX</span><br>designing web/app interfaces</li>
+                               <li><span>Web development</span><br>web app development</li>
+                               <li><span>App developement</span><br>Building Androind/ios apps</li>
+                          </ul>
+                     </div>
+                     <div class="tab-content" id="Education">
+                        <ul> 
+                            <li><span>2026</span><br>software web developement</li>
+                             <li><span>2022</span><br>BE from Huvinahadagli.</li>
+                              <li><span>2018</span><br>Diploma from Harihar.</li>
+                        </ul>
+                    </div>
+                </div>
+             </div>
+        </div>
+    </div>
+..............................services.....................
+ <div id="services">
+    <div class="container">
+        <h1 class="sub-title">My services</h1>
+        <div class="services-list">
+        <div>
+            <h2>web design</h2>
+            <p>gtdhhtrjygng fhtjgv  fety ddtrgdvd </p>
+            <a href="#">learn more</a>
+        </div>
+        <div>
+            <h2>UI/UX design</h2>
+            <p>gtdhhtrjygng fhtjgv  fety ddtrgdvd </p>
+            <a href="#">learn more</a>
+        </div>
+        <div>
+            <h2>app design</h2>
+            <p>gtdhhtrjygng fhtjgv  fety ddtrgdvd </p>
+            <a href="#">learn more</a>
+        </div>
+<script>
+    var tablinks = document.getElementsByClassName("tab-links");
+    var tabcontents = document.getElementsByClassName("tab-contents");
+   
+    function opentab(tabname){
+        for(tablink of tablinks){
+            tablink.classList.remove("active-link")
+        }
+         for(tabcontent of tabcontents){
+            tabcontent.classList.remove("active-tab")
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementsById(tabname).classList.add("active-tab");
+    }
+</script>
+</div>
+</div>
+</div>
+</body>
+</html>
